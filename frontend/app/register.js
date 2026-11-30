@@ -31,14 +31,6 @@ export default function Register() {
 
     console.log("HANDLE REGISTER STARTED");
 
-    console.log("FORM VALUES:", {
-      companyName,
-      email,
-      phone,
-      passwordLength: password.length,
-      confirmPasswordLength: confirmPassword.length,
-    });
-
     if (password !== confirmPassword) {
       console.log("PASSWORDS DO NOT MATCH");
 
@@ -77,11 +69,6 @@ export default function Register() {
       );
 
       const data = await response.json();
-
-      console.log(
-        "REGISTER RESPONSE:",
-        data
-      );
 
       if (!response.ok) {
         throw new Error(
