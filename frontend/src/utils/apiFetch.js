@@ -16,7 +16,7 @@ export const apiFetch = async (endpoint, options = {}) => {
   });
 
   // Authentication failures
-  if (response.status === 401 || response.status === 403) {
+  if (response.status === 401) {
     forceLogout();
     throw new Error("Session expired");
   }
