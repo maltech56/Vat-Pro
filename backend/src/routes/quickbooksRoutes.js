@@ -1,5 +1,7 @@
 const express = require("express");
 const router = express.Router();
+router.use(require("../middleware/quickbooksTrialGate"));
+
 
 const authMiddleware = require("../middleware/authMiddleware");
 const companyAccess = require("../middleware/companyAccess");
