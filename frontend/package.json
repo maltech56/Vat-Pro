@@ -55,6 +55,7 @@
       "minimatch": {
         "brace-expansion": "1.1.22"
       }
-    }
+    },
+    "cross-spawn": "7.1.1"
   }
 }
