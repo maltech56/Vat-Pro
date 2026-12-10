@@ -31,6 +31,7 @@ import { getUser } from "../src/utils/session";
 import { useCompany } from "../context/CompanyContext";
 import { formatCurrency } from "../src/utils/formatters";
 import { apiFetch } from "../src/utils/apiFetch";
+import SupportChatWidget from "../components/SupportChatWidget";
 
 const VAT_DUE_DAY = 28;
 
@@ -635,6 +636,7 @@ export default function Dashboard() {
         vatAlert={vatAlert}
       />
       <View style={styles.main}>
+        {process.env.EXPO_PUBLIC_ENABLE_HELP_ASSISTANT === "true" && <SupportChatWidget />}
 
         {activePage === "Dashboard" && (
           <View style={{ flex: 1 }}>

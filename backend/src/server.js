@@ -105,6 +105,7 @@ app.use("/api/import-templates", importTemplateRoutes);
 app.use("/api/import-batches", importBatchRoutes);
 app.use("/api/imports", importRoutes);
 app.use("/api/audit", auditRoutes);
+app.use("/api/support-chat", require("./routes/supportChatRoutes"));
 
 if (quickbooksEnabled) {
   app.use("/api/quickbooks", require("./routes/quickbooksRoutes"));
